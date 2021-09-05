@@ -28,7 +28,9 @@ Algumas extensões que podem auxiliar durante o desenvolvimento.
 
 ## Configurações
 
-Configurações independentes de extensões intaldas.
+Configurações independentes de extensões instaladas.
+
+Para utilizadas digite `Ctrl + Shift + P` e procure por `Settings (JSON)`.
 
 ```json
 "editor.rulers": [
