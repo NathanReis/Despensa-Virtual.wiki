@@ -6,7 +6,7 @@ Algumas extensões que podem auxiliar durante o desenvolvimento.
 
 ### Aparência
 
-- [Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme): Altera os ícones de arquivos e diretórios tornando-os mais fácil de serem identificados além de permitir customiza-los.
+- [Material Icon Theme](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme): Altera os ícones de arquivos e diretórios tornando-os mais fáceis de serem identificados além de permitir customiza-los.
 - [Power Mode](https://marketplace.visualstudio.com/items?itemName=hoovercj.vscode-power-mode): Adiciona efeitos a cada tecla clicada, permite um incrível aumento de produtividade 👀.
 
 ### Docker
@@ -24,13 +24,13 @@ Algumas extensões que podem auxiliar durante o desenvolvimento.
 
 ### JavaScript
 
-- [CodeMetrics](https://marketplace.visualstudio.com/items?itemName=kisstkondoros.vscode-codemetrics): Exibe a complexidade ciclomática de funções, método e classes.
+- [CodeMetrics](https://marketplace.visualstudio.com/items?itemName=kisstkondoros.vscode-codemetrics): Exibe a complexidade ciclomática de funções, métodos e classes.
 
 ## Configurações
 
 Configurações independentes de extensões instaladas.
 
-Para utilizadas digite `Ctrl + Shift + P` e procure por `Settings (JSON)`.
+Para utilizá-las, digite `Ctrl + Shift + P` e procure por `Settings (JSON)`.
 
 ```json
 "editor.rulers": [
