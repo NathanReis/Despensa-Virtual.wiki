@@ -33,6 +33,7 @@ Configurações independentes de extensões instaladas.
 Para utilizá-las, digite `Ctrl + Shift + P` e procure por `Settings (JSON)`.
 
 ```json
+"editor.formatOnSave": true,
 "editor.rulers": [
   {
     "color": "#FFFF00",
@@ -43,6 +44,10 @@ Para utilizá-las, digite `Ctrl + Shift + P` e procure por `Settings (JSON)`.
     "column": 120
   }
 ],
+"editor.trimAutoWhitespace": true,
+"editor.wordWrap": "wordWrapColumn",
+"editor.wordWrapColumn": 120,
+"editor.wrappingIndent": "same",
 "files.encoding": "utf8",
 "files.eol": "\n",
 "files.insertFinalNewline": true,
