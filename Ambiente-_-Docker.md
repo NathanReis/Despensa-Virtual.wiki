@@ -8,44 +8,16 @@ No momento todos containers criados são para uso em ambiente de desenvolvimento
 
 > ## ❗ Atenção
 >
-> ⚠ O repositório deve ser clonado em um Linux para utilizar os containers
+> ⚠ Deve ser utilizado um Linux para trabalhar com containers
 >
 > Para desenvolvimento com `React` ou `React Native`, existe uma incompatibilidade entre Linux e Windows que não permite o funcionamento do `hot-reload` e `fast refresh`, ou seja, cada vez que for preciso visualizar uma modificação será necessário reiniciar a aplicação manualmente.
 >
 > Caso você utilize Windows, faça a instalação de alguma distribuição Linux para ser usada através do WSL, recomendamos o [Ubuntu](https://www.microsoft.com/pt-br/p/ubuntu/9nblggh4msv6?activetab=pivot:overviewtab).
 
-Por conta da estrutura do repositório, cada parte da solução está em uma `branch` diferente, então para conseguir utilizar o Docker será precisa clonar os repositórios em uma ordem e estrutura específica.
+Por conta da estrutura do repositório, cada parte da solução está em uma `branch` diferente, então para conseguir utilizar o Docker será preciso clonar os repositórios em uma ordem e estrutura específica.
 
-## Subindo todos containers
+Para criar a estrutura necessária [clique aqui](https://github.com/NathanReis/FTT-TCC/wiki/Ambiente-_-Docker-_-Estrutura).
 
-Estando na raiz do repositório, execute o comando:
+Para ver os principais comandos [clique aqui](https://github.com/NathanReis/FTT-TCC/wiki/Ambiente-_-Docker-_-Comandos).
 
-```bash
-docker-compose up -d
-```
-
-## Derrubando todos containers
-
-Estando na raiz do repositório, execute o comando:
-
-```bash
-docker-compose down
-```
-
-## Acessando um container
-
-O container precisa estar em execução para ser acessado, caso contrário você receberá um erro, utilize o comando:
-
-```bash
-docker exec -it <nomecontainer> sh
-```
-
-Substitua o `<nomecontainer>` pelo nome do container que deseja acessar, para conferir quais nomes estão disponível, abra o arquivo [docker-compose.yaml](https://github.com/NathanReis/FTT-TCC/blob/main/docker-compose.yaml) e observe que para cada `service` existe um atributo `container_name`.
-
-### Saindo do container acessado
-
-No terminal do container acessado basta digitar:
-
-```bash
-exit
-```
+Existe uma peculiaridade pare acessar o aplicativo móvel, [clique aqui](https://github.com/NathanReis/FTT-TCC/wiki/Ambiente-_-Docker-_-Mobile) para saber como acessar.
