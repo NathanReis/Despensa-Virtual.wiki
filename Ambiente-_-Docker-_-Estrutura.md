@@ -1,4 +1,4 @@
-# Estrutura do projeto
+# Criar estrutura
 
 A estrutura das branches será a seguinte:
 
