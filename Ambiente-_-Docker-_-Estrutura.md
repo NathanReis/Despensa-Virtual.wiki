@@ -1,4 +1,4 @@
-# Estrutura
+# Estrutura do projeto
 
 A estrutura das branches será a seguinte:
 
@@ -38,8 +38,62 @@ git checkout environment-docker
 
 ## Passo 4:
 
-Clone o repositório.
+Clone o repositório, desta vez passando o nome da pasta que será criada como `api`.
 
 ```bash
-git clone git@github.com:NathanReis/FTT-TCC.git
+git clone git@github.com:NathanReis/FTT-TCC.git api
 ```
+
+## Passo 5:
+
+Acesse a pasta do repositório clonado:
+
+```bash
+cd api
+```
+
+## Passo 6:
+
+Altere a branch `main` pela `api`.
+
+```bash
+git checkout api
+```
+
+## Passo 7:
+
+Retorne a pasta referente ao primeiro clone:
+
+```bash
+cd ..
+```
+
+## Passo 8:
+
+Clone o repositório, desta vez passando o nome da pasta que será criada como `mobile`.
+
+```bash
+git clone git@github.com:NathanReis/FTT-TCC.git mobile
+```
+
+## Passo 9:
+
+Acesse a pasta do repositório clonado:
+
+```bash
+cd mobile
+```
+
+## Passo 10:
+
+Altere a branch `main` pela `mobile`.
+
+```bash
+git checkout mobile
+```
+
+---
+
+Pronto, sua estrutura esta finalizada e pronta para ser utilizada com o Docker.
+
+[Clique aqui](https://github.com/NathanReis/FTT-TCC/wiki/Ambiente-_-Docker-_-Comandos) para ver os principais comandos.
