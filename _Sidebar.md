@@ -3,6 +3,7 @@
 Ambiente
 - [Docker](https://github.com/NathanReis/FTT-TCC/wiki/Ambiente-_-Docker)
   - [Criar estrutura](https://github.com/NathanReis/FTT-TCC/wiki/Ambiente-_-Docker-_-Estrutura)
+  - [Principais comandos](https://github.com/NathanReis/FTT-TCC/wiki/Ambiente-_-Docker-_-Comandos)
   - [Acessar aplicativo](https://github.com/NathanReis/FTT-TCC/wiki/Ambiente-_-Docker-_-Mobile)
 
 Canva
