@@ -22,7 +22,7 @@ Algumas extensões que podem auxiliar durante o desenvolvimento.
 - [Code Spell Checker](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker): Indica quais palavras estão escritas erradas com base no Inglês.
 - [Portuguese (Brazil) Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-pt-BR): Altera o idioma do VS Code para Português - Brasil.
 
-### JavaScript
+### JavaScript/TypeScript
 
 - [CodeMetrics](https://marketplace.visualstudio.com/items?itemName=kisstkondoros.vscode-codemetrics): Exibe a complexidade ciclomática de funções, métodos e classes.
 
