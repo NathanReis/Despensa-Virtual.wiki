@@ -7,6 +7,8 @@ Para utilizar o Docker, é necessário conhecer alguns comandos para serem usado
 > 1. Para utilizar os comandos do `docker-compose` é necessário estar na pasta referente ao primeiro clone feito, pois ele utiliza o arquivo [docker-compose.yaml](https://github.com/NathanReis/FTT-TCC/blob/environment-docker/docker-compose.yaml) como referência.
 > 
 > 2. Pode ser que ao utilizar os comandos de erro de falta de permissão, caso isso ocorra adicione `sudo` antes de todos os comandos.
+> 
+> 3. Está página considera que você já passou pela [criar estrutura](https://github.com/NathanReis/FTT-TCC/wiki/Ambiente-_-Docker-_-Estrutura).
 
 ## Subir containers
 
