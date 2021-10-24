@@ -13,3 +13,4 @@ Desenvolvimento
 - [VS Code](https://github.com/NathanReis/FTT-TCC/wiki/Desenvolvimento-_-VS-Code)
 
 Mobile
+* [Gerar e baixar APK](https://github.com/NathanReis/FTT-TCC/wiki/Mobile---Gerar-APK)
