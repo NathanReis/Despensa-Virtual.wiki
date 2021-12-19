@@ -17,7 +17,7 @@ Obs.: A estrutura apresentada utiliza o nome das branches como referências, mas
 Clone o repositório.
 
 ```bash
-git clone git@github.com:NathanReis/FTT-TCC.git
+git clone https://github.com/NathanReis/FTT-TCC.git
 ```
 
 ## Passo 2:
@@ -41,7 +41,7 @@ git checkout environment-docker
 Clone o repositório, desta vez passando o nome da pasta que será criada como `api`.
 
 ```bash
-git clone git@github.com:NathanReis/FTT-TCC.git api
+git clone https://github.com/NathanReis/FTT-TCC.git api
 ```
 
 ## Passo 5:
@@ -73,7 +73,7 @@ cd ..
 Clone o repositório, desta vez passando o nome da pasta que será criada como `mobile`.
 
 ```bash
-git clone git@github.com:NathanReis/FTT-TCC.git mobile
+git clone https://github.com/NathanReis/FTT-TCC.git mobile
 ```
 
 ## Passo 9:
