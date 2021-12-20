@@ -50,7 +50,7 @@ O `sh` é comando que será executado no container ao ser feito o acesso, no cas
 
 ## Encerrar acesso ao container
 
-Basta usar o comando seguinte comando:
+Basta usar o seguinte comando:
 
 ```bash
 exit
@@ -70,4 +70,20 @@ Consulte o arquivo [docker-compose.yaml](https://github.com/NathanReis/FTT-TCC/b
 
 ```bash
 docker-compose down <nome_do_servico>
+```
+
+## Reiniciar containers
+
+O comando abaixo irá reiniciar todos os containers de uma vez.
+
+```bash
+docker-compose restart
+```
+
+Para reiniciar um único container, basta passar o nome do serviço que deseja encerrar substituindo o trecho `<nome_do_servico>`.
+
+Consulte o arquivo [docker-compose.yaml](https://github.com/NathanReis/FTT-TCC/blob/environment-docker/docker-compose.yaml) para ver os serviços existentes.
+
+```bash
+docker-compose restart <nome_do_servico>
 ```
