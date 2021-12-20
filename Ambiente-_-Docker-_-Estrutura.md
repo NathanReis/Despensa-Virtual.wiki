@@ -62,13 +62,21 @@ git checkout api
 
 ## Passo 7:
 
+Criar arquivo `.env` com base no `.env.example` e preencher as variáveis de ambiente necessárias.
+
+```bash
+cp .env.example .env
+```
+
+## Passo 8:
+
 Retorne a pasta referente ao primeiro clone:
 
 ```bash
 cd ..
 ```
 
-## Passo 8:
+## Passo 9:
 
 Clone o repositório, desta vez passando o nome da pasta que será criada como `mobile`.
 
@@ -76,7 +84,7 @@ Clone o repositório, desta vez passando o nome da pasta que será criada como `
 git clone https://github.com/NathanReis/FTT-TCC.git mobile
 ```
 
-## Passo 9:
+## Passo 10:
 
 Acesse a pasta do repositório clonado:
 
@@ -84,7 +92,7 @@ Acesse a pasta do repositório clonado:
 cd mobile
 ```
 
-## Passo 10:
+## Passo 11:
 
 Altere a branch `main` pela `mobile`.
 
