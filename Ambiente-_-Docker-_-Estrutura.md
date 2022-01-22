@@ -5,8 +5,10 @@ A estrutura das branches será a seguinte:
 > environment-docker
 > 
 > > api
-> > 
+> >
 > > mobile
+> >
+> > ocr
 
 Siga os passos seguintes para montar a estrutura mostrada acima.
 
@@ -22,7 +24,7 @@ git clone https://github.com/NathanReis/FTT-TCC.git
 
 ## Passo 2:
 
-Acesse a pasta do repositório clonado:
+Acesse a pasta do repositório clonado.
 
 ```bash
 cd FTT-TCC
@@ -46,7 +48,7 @@ git clone https://github.com/NathanReis/FTT-TCC.git api
 
 ## Passo 5:
 
-Acesse a pasta do repositório clonado:
+Acesse a pasta do repositório clonado.
 
 ```bash
 cd api
@@ -70,7 +72,7 @@ cp .env.example .env
 
 ## Passo 8:
 
-Retorne a pasta referente ao primeiro clone:
+Retorne a pasta referente ao primeiro clone.
 
 ```bash
 cd ..
@@ -86,7 +88,7 @@ git clone https://github.com/NathanReis/FTT-TCC.git mobile
 
 ## Passo 10:
 
-Acesse a pasta do repositório clonado:
+Acesse a pasta do repositório clonado.
 
 ```bash
 cd mobile
@@ -98,6 +100,46 @@ Altere a branch `main` pela `mobile`.
 
 ```bash
 git checkout mobile
+```
+
+## Passo 12:
+
+Retorne a pasta referente ao primeiro clone.
+
+```bash
+cd ..
+```
+
+## Passo 13:
+
+Clone o repositório, desta vez passando o nome da pasta que será criada como `ocr`.
+
+```bash
+git clone https://github.com/NathanReis/FTT-TCC.git ocr
+```
+
+## Passo 14:
+
+Acesse a pasta do repositório clonado.
+
+```bash
+cd ocr
+```
+
+## Passo 15:
+
+Altere a branch `main` pela `ocr`.
+
+```bash
+git checkout ocr
+```
+
+## Passo 16:
+
+Criar arquivo `.env` com base no `.env.example` e preencher as variáveis de ambiente necessárias.
+
+```bash
+cp .env.example .env
 ```
 
 ---
