@@ -134,14 +134,6 @@ Altere a branch `main` pela `ocr`.
 git checkout ocr
 ```
 
-## Passo 16:
-
-Criar arquivo `.env` com base no `.env.example` e preencher as variáveis de ambiente necessárias.
-
-```bash
-cp .env.example .env
-```
-
 ---
 
 Pronto, sua estrutura esta finalizada e pronta para ser utilizada com o Docker.
