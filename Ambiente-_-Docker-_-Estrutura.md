@@ -6,9 +6,9 @@ A estrutura das branches será a seguinte:
 > 
 > > api
 > >
-> > mobile
-> >
 > > ocr
+> >
+> > mobile
 
 Siga os passos seguintes para montar a estrutura mostrada acima.
 
@@ -80,10 +80,10 @@ cd ..
 
 ## Passo 9:
 
-Clone o repositório, desta vez passando o nome da pasta que será criada como `mobile`.
+Clone o repositório, desta vez passando o nome da pasta que será criada como `ocr`.
 
 ```bash
-git clone https://github.com/NathanReis/FTT-TCC.git mobile
+git clone https://github.com/NathanReis/FTT-TCC.git ocr
 ```
 
 ## Passo 10:
@@ -91,26 +91,18 @@ git clone https://github.com/NathanReis/FTT-TCC.git mobile
 Acesse a pasta do repositório clonado.
 
 ```bash
-cd mobile
+cd ocr
 ```
 
 ## Passo 11:
 
-Altere a branch `main` pela `mobile`.
+Altere a branch `main` pela `ocr`.
 
 ```bash
-git checkout mobile
+git checkout ocr
 ```
 
 ## Passo 12:
-
-Criar arquivo `.env` com base no `.env.example` e preencher as variáveis de ambiente necessárias.
-
-```bash
-cp .env.example .env
-```
-
-## Passo 13:
 
 Retorne a pasta referente ao primeiro clone.
 
@@ -118,28 +110,36 @@ Retorne a pasta referente ao primeiro clone.
 cd ..
 ```
 
-## Passo 14:
+## Passo 13:
 
-Clone o repositório, desta vez passando o nome da pasta que será criada como `ocr`.
+Clone o repositório, desta vez passando o nome da pasta que será criada como `mobile`.
 
 ```bash
-git clone https://github.com/NathanReis/FTT-TCC.git ocr
+git clone https://github.com/NathanReis/FTT-TCC.git mobile
 ```
 
-## Passo 15:
+## Passo 14:
 
 Acesse a pasta do repositório clonado.
 
 ```bash
-cd ocr
+cd mobile
+```
+
+## Passo 15:
+
+Altere a branch `main` pela `mobile`.
+
+```bash
+git checkout mobile
 ```
 
 ## Passo 16:
 
-Altere a branch `main` pela `ocr`.
+Criar arquivo `.env` com base no `.env.example` e preencher as variáveis de ambiente necessárias.
 
 ```bash
-git checkout ocr
+cp .env.example .env
 ```
 
 ---
