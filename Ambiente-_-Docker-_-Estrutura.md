@@ -104,13 +104,21 @@ git checkout mobile
 
 ## Passo 12:
 
+Criar arquivo `.env` com base no `.env.example` e preencher as variáveis de ambiente necessárias.
+
+```bash
+cp .env.example .env
+```
+
+## Passo 13:
+
 Retorne a pasta referente ao primeiro clone.
 
 ```bash
 cd ..
 ```
 
-## Passo 13:
+## Passo 14:
 
 Clone o repositório, desta vez passando o nome da pasta que será criada como `ocr`.
 
@@ -118,7 +126,7 @@ Clone o repositório, desta vez passando o nome da pasta que será criada como `
 git clone https://github.com/NathanReis/FTT-TCC.git ocr
 ```
 
-## Passo 14:
+## Passo 15:
 
 Acesse a pasta do repositório clonado.
 
@@ -126,7 +134,7 @@ Acesse a pasta do repositório clonado.
 cd ocr
 ```
 
-## Passo 15:
+## Passo 16:
 
 Altere a branch `main` pela `ocr`.
 
