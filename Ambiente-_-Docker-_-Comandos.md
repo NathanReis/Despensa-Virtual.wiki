@@ -4,9 +4,9 @@ Para utilizar o Docker, é necessário conhecer alguns comandos para serem usado
 
 > ### Observações
 > 
-> 1. Para utilizar os comandos do `docker-compose` é necessário estar na pasta referente ao primeiro clone feito, pois ele utiliza o arquivo [docker-compose.yaml](https://github.com/NathanReis/FTT-TCC/blob/environment-docker/docker-compose.yaml) como referência.
+> 1. Para utilizar os comandos do `docker-compose`, é necessário estar na pasta referente ao primeiro clone feito, pois ele utiliza o arquivo [docker-compose.yaml](https://github.com/NathanReis/FTT-TCC/blob/environment-docker/docker-compose.yaml) como referência.
 > 
-> 2. Pode ser que ao utilizar os comandos de erro de falta de permissão, caso isso ocorra adicione `sudo` antes de todos os comandos.
+> 2. Pode ser que ao utilizar os comandos de erro de falta de permissão, caso isso ocorra, adicione `sudo` antes de todos os comandos.
 > 
 > 3. Está página considera que você já passou pela [criar estrutura](https://github.com/NathanReis/FTT-TCC/wiki/Ambiente-_-Docker-_-Estrutura).
 
@@ -62,14 +62,6 @@ O comando abaixo irá derrubar todos os containers de uma vez.
 
 ```bash
 docker-compose down
-```
-
-Para derrubar um único container, basta passar o nome do serviço que deseja encerrar substituindo o trecho `<nome_do_servico>`.
-
-Consulte o arquivo [docker-compose.yaml](https://github.com/NathanReis/FTT-TCC/blob/environment-docker/docker-compose.yaml) para ver os serviços existentes.
-
-```bash
-docker-compose down <nome_do_servico>
 ```
 
 ## Reiniciar containers
