@@ -14,3 +14,7 @@ Desenvolvimento
 
 Mobile
 * [Gerar e baixar APK](https://github.com/NathanReis/FTT-TCC/wiki/Mobile---Gerar-APK)
+
+Alexa
+- [Documentação](https://github.com/NathanReis/Despensa-Virtual/wiki/Documenta%C3%A7%C3%A3o-comandos-Alexa)
+
