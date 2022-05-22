@@ -5,9 +5,7 @@ Ambiente
   - [Criar estrutura](https://github.com/NathanReis/FTT-TCC/wiki/Ambiente-_-Docker-_-Estrutura)
   - [Principais comandos](https://github.com/NathanReis/FTT-TCC/wiki/Ambiente-_-Docker-_-Comandos)
   - [Acessar aplicativo](https://github.com/NathanReis/FTT-TCC/wiki/Ambiente-_-Docker-_-Mobile)
-
-Desenvolvimento
-- [VS Code](https://github.com/NathanReis/FTT-TCC/wiki/Desenvolvimento-_-VS-Code)
+- [VS Code](https://github.com/NathanReis/Despensa-Virtual/wiki/Ambiente-_-VS-Code)
 
 Mobile
 * [Gerar e baixar APK](https://github.com/NathanReis/FTT-TCC/wiki/Mobile---Gerar-APK)
